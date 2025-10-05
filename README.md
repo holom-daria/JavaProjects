@@ -9,7 +9,8 @@
 - ![Description](images/screenshot.png)
 - <img width="904" height="215" alt="image" src="https://github.com/user-attachments/assets/c3f2c027-8eca-48f1-85e0-3f8a1a3fedc8" />
 - <img width="950" height="500" alt="image" src="https://github.com/user-attachments/assets/7031b472-8198-42d9-8ead-04925f5c8c37" />
-- <img width="870" height="508" alt="image" src="https://github.com/user-attachments/assets/1b6e735c-b85f-4ce4-bc2b-e573eec60cfd" />
+- <img width="882" height="293" alt="image" src="https://github.com/user-attachments/assets/e80e5db3-172a-45d3-a855-637d3015c446" />
+
 
 
 
