@@ -1,0 +1,6 @@
+org.example
+org.example.BusinessLogic
+org.example.DataAccess
+org.example.DataModel
+org.example.GUI
+org.example.Reflection
